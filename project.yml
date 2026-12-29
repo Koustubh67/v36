@@ -1,0 +1,93 @@
+name: PulseDeck
+options:
+  bundleIdPrefix: com.zapp
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: "12.0.0"
+
+targets:
+  PulseDeck:
+    type: application
+    platform: iOS
+    sources:
+      - path: PulseDeck
+    info:
+      path: PulseDeck/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: PulseDeck
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UIBackgroundModes: [audio]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zapp.test
+        PRODUCT_NAME: PulseDeck
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: YES
+        CODE_SIGN_STYLE: Automatic
+      configs:
+        Release:
+          SWIFT_COMPILATION_MODE: wholemodule
+          DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+    dependencies:
+      - package: Firebase
+        product: FirebaseDatabase
+      - package: Firebase
+        product: FirebaseRemoteConfig
+      - package: Firebase
+        product: FirebaseAppCheck
+
+  PulseDeckTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PulseDeckTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zapp.test.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PulseDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PulseDeck"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+    dependencies:
+      - target: PulseDeck
+
+schemes:
+  PulseDeck:
+    build:
+      targets:
+        PulseDeck: all
+        PulseDeckTests: [test]
+    test:
+      targets:
+        - PulseDeckTests

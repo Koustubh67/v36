@@ -1,0 +1,81 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "library": {
+      "$deviceId": {
+        ".read": "$deviceId.length === 36 && $deviceId.matches(/^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$/)",
+        ".write": "$deviceId.length === 36 && $deviceId.matches(/^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$/)",
+
+        "folders": {
+          ".indexOn": ["createdAt"],
+          "$folderId": {
+            ".validate": "newData.hasChildren(['name', 'emoji', 'color', 'createdAt']) && $folderId.length <= 64",
+            "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 30" },
+            "emoji": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 16" },
+            "color": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5" },
+            "createdAt": { ".validate": "newData.isNumber() && newData.val() <= now" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "items": {
+          ".indexOn": ["createdAt", "folderId"],
+          "$itemId": {
+            ".validate": "newData.hasChildren(['folderId', 'kind', 'title', 'trackA', 'positionA', 'createdAt']) && $itemId.length <= 64",
+            "folderId": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 64" },
+            "kind": { ".validate": "newData.isString() && (newData.val() === 'mix' || newData.val() === 'song')" },
+            "title": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 80" },
+            "trackA": {
+              ".validate": "newData.hasChildren(['id', 'title', 'artist', 'duration', 'source'])",
+              "id": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 80" },
+              "title": { ".validate": "newData.isString() && newData.val().length <= 200" },
+              "artist": { ".validate": "newData.isString() && newData.val().length <= 120" },
+              "artworkURL": { ".validate": "newData.isString() && newData.val().beginsWith('https://') && newData.val().length <= 500" },
+              "duration": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 14400" },
+              "bpm": { ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() < 400" },
+              "musicalKey": { ".validate": "newData.isString() && newData.val().length <= 24" },
+              "genre": { ".validate": "newData.isString() && newData.val().length <= 40" },
+              "playCount": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+              "source": { ".validate": "newData.isString() && newData.val().matches(/^(audius_stream|beat_pack|local)$/)" },
+              "$other": { ".validate": false }
+            },
+            "trackB": {
+              ".validate": "newData.hasChildren(['id', 'title', 'artist', 'duration', 'source'])",
+              "id": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 80" },
+              "title": { ".validate": "newData.isString() && newData.val().length <= 200" },
+              "artist": { ".validate": "newData.isString() && newData.val().length <= 120" },
+              "artworkURL": { ".validate": "newData.isString() && newData.val().beginsWith('https://') && newData.val().length <= 500" },
+              "duration": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 14400" },
+              "bpm": { ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() < 400" },
+              "musicalKey": { ".validate": "newData.isString() && newData.val().length <= 24" },
+              "genre": { ".validate": "newData.isString() && newData.val().length <= 40" },
+              "playCount": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+              "source": { ".validate": "newData.isString() && newData.val().matches(/^(audius_stream|beat_pack|local)$/)" },
+              "$other": { ".validate": false }
+            },
+            "positionA": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 14400" },
+            "positionB": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 14400" },
+            "tempoA": { ".validate": "newData.isNumber() && newData.val() >= -50 && newData.val() <= 50" },
+            "tempoB": { ".validate": "newData.isNumber() && newData.val() >= -50 && newData.val() <= 50" },
+            "crossfader": { ".validate": "newData.isNumber() && newData.val() >= -1 && newData.val() <= 1" },
+            "createdAt": { ".validate": "newData.isNumber() && newData.val() <= now" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        "$other": { ".validate": false }
+      }
+    },
+
+    "reports": {
+      "$trackId": {
+        "$deviceId": {
+          ".write": "!data.exists() && $trackId.length <= 64 && $deviceId.length === 36 && $deviceId.matches(/^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$/)",
+          ".validate": "newData.isBoolean() && newData.val() === true"
+        }
+      }
+    }
+  }
+}

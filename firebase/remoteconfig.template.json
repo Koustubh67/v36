@@ -1,0 +1,95 @@
+{
+  "parameters": {
+    "audius_api_host": {
+      "defaultValue": {
+        "value": "https://api.audius.co"
+      },
+      "description": "Base URL of the Audius public API. The app only accepts https://*.audius.co hosts.",
+      "valueType": "STRING"
+    },
+    "audius_app_name": {
+      "defaultValue": {
+        "value": "PulseDeck"
+      },
+      "description": "app_name sent to Audius with every request (required by their API terms).",
+      "valueType": "STRING"
+    },
+    "trending_time_range": {
+      "defaultValue": {
+        "value": "week"
+      },
+      "description": "Trending window: week, month, year or allTime.",
+      "valueType": "STRING"
+    },
+    "max_track_minutes": {
+      "defaultValue": {
+        "value": "12"
+      },
+      "description": "Tracks longer than this are hidden from Explore (keeps downloads small).",
+      "valueType": "NUMBER"
+    },
+    "smart_blend_beats": {
+      "defaultValue": {
+        "value": "16"
+      },
+      "description": "Default Smart Blend length in beats (8, 16 or 32).",
+      "valueType": "NUMBER"
+    },
+    "tempo_range_percent": {
+      "defaultValue": {
+        "value": "8"
+      },
+      "description": "Pitch fader range in percent (4-50).",
+      "valueType": "NUMBER"
+    },
+    "maintenance_message": {
+      "defaultValue": {
+        "value": " "
+      },
+      "description": "If not blank, shown as a banner at the top of the app.",
+      "valueType": "STRING"
+    },
+    "cache_limit_mb": {
+      "defaultValue": {
+        "value": "400"
+      },
+      "description": "Maximum disk space used for cached tracks (100-2000 MB).",
+      "valueType": "NUMBER"
+    },
+    "feature_sound_pads": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Shows the tabla / dhol / drum sound pads and rhythm loops on the Decks screen.",
+      "valueType": "BOOLEAN"
+    },
+    "default_region": {
+      "defaultValue": {
+        "value": "global"
+      },
+      "description": "Country filter selected on first launch: global, india, pakistan, usa, uk, korea, japan, latin, brazil, africa, arabic.",
+      "valueType": "STRING"
+    },
+    "reel_max_seconds": {
+      "defaultValue": {
+        "value": "210"
+      },
+      "description": "Songs up to this length (60–300 s) appear in the Reel-ready shelf.",
+      "valueType": "NUMBER"
+    },
+    "blocked_terms": {
+      "defaultValue": {
+        "value": "arijit singh,shreya ghoshal,sidhu moose wala,sidhu moosewala,diljit dosanjh,a.r. rahman,ar rahman,atif aslam,neha kakkar,yo yo honey singh,honey singh,badshah,jubin nautiyal,lata mangeshkar,kishore kumar,sonu nigam,ap dhillon,karan aujla,t-series,zee music,tips official,sony music,universal music,taylor swift,ed sheeran,the weeknd,billie eilish,dua lipa,justin bieber,ariana grande,bruno mars,olivia rodrigo,bad bunny,blackpink,bts official,beyonce,rihanna,eminem,coldplay,imagine dragons"
+      },
+      "description": "Comma-separated, case-insensitive words; any song whose title or artist contains one is hidden. Use for rights complaints.",
+      "valueType": "STRING"
+    },
+    "blocked_track_ids": {
+      "defaultValue": {
+        "value": ""
+      },
+      "description": "Comma-separated Audius track IDs to hide (copy them from /reports in Realtime Database).",
+      "valueType": "STRING"
+    }
+  }
+}
