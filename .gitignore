@@ -2,3 +2,4 @@
 /asc/screenshots/
 /asc/config.json
 /asc/AuthKey_*.p8
+.DS_Store

@@ -42,7 +42,6 @@ enum Theme {
     enum Metrics {
         static let gutter: CGFloat = 16
         static let corner: CGFloat = 22
-        static let smallCorner: CGFloat = 12
         static let minTouch: CGFloat = 44
     }
 

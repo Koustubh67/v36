@@ -13,9 +13,6 @@ enum TrackSource: String, Codable, Hashable, Sendable {
         case .local: "MY MUSIC"
         }
     }
-
-    /// Streamed catalog audio is mixed live but never routed into offline export.
-    var isExportEligible: Bool { self != .audiusStream }
 }
 
 struct Track: Identifiable, Hashable, Codable, Sendable {

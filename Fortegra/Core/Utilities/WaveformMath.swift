@@ -27,20 +27,4 @@ enum WaveformMath {
         let last = max(first + 1, min(peaks.count, first + Int(length * binsPerSecond)))
         return Array(peaks[first..<last])
     }
-
-    /// Deterministic, music-like placeholder peaks for onboarding illustrations and previews.
-    static func demoPeaks(count: Int, seed: UInt64) -> [Float] {
-        var state = seed &+ 0x9E37_79B9_7F4A_7C15
-        func next() -> Double {
-            state ^= state << 13
-            state ^= state >> 7
-            state ^= state << 17
-            return Double(state % 10_000) / 10_000
-        }
-        return (0..<count).map { index in
-            let phrase = 0.55 + 0.45 * sin(Double(index) / Double(max(count, 1)) * .pi * 3)
-            let beat = index % 4 == 0 ? 1.0 : 0.72
-            return Float(min(1, max(0.08, phrase * beat * (0.65 + 0.35 * next()))))
-        }
-    }
 }

@@ -97,28 +97,6 @@ struct SourceBadge: View {
     }
 }
 
-struct StatusPill: View {
-    let text: String
-    let color: Color
-    var pulsing = false
-
-    var body: some View {
-        HStack(spacing: 6) {
-            Circle()
-                .fill(color)
-                .frame(width: 6, height: 6)
-                .shadow(color: color.opacity(pulsing ? 0.9 : 0), radius: 4)
-            Text(text)
-                .engraved(Theme.Palette.textSecondary, size: 9)
-        }
-        .padding(.horizontal, 9)
-        .padding(.vertical, 6)
-        .background(Capsule().fill(Theme.Palette.surface))
-        .overlay(Capsule().strokeBorder(Theme.Palette.hairline))
-        .accessibilityElement(children: .combine)
-    }
-}
-
 // MARK: - Buttons
 
 /// Cream key with ink text — the one loud action on a screen.

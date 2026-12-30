@@ -9,14 +9,6 @@ extension TimeInterval {
     }
 }
 
-extension Optional where Wrapped == Double {
-    /// `126.0` for a known BPM, `—` when the catalog has none.
-    var bpmText: String {
-        guard let value = self, value > 0 else { return "—" }
-        return String(format: "%.1f", value)
-    }
-}
-
 extension Double {
     /// Signed percent with one decimal, e.g. `+2.4%`.
     var signedPercentText: String {
