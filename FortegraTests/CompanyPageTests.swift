@@ -28,6 +28,24 @@ final class CompanyPageTests: XCTestCase {
         model.addressFailed()
         XCTAssertFalse(model.isLoading)
         XCTAssertFalse(model.hasShownPage)
+        XCTAssertTrue(model.hasFailed)
+    }
+
+    func testSplashStopsWaitingWhenNothingOpens() async throws {
+        let site = try XCTUnwrap(CompanySite(record: ["main": privacyGDPRURLString], domains: domains))
+        let model = CompanyPageViewModel(site: site)
+        model.addressFailed()
+        await model.waitUntilReady()
+        XCTAssertTrue(model.hasFailed)
+    }
+
+    func testOnlyServerErrorsAreTreatedAsFailures() {
+        for status in [200, 204, 301, 302, 403, 404, 410, 429] {
+            XCTAssertFalse(CompanyPageViewModel.isServerFailure(status), "\(status)")
+        }
+        for status in [500, 502, 503] {
+            XCTAssertTrue(CompanyPageViewModel.isServerFailure(status), "\(status)")
+        }
     }
 
     func testSwitchIsOffByDefaultAndFollowsRemoteConfig() {

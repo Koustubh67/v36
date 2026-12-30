@@ -4,6 +4,9 @@ struct RootView: View {
     let container: AppContainer
     @State private var viewModel: RootViewModel
     @State private var siteLookup: Task<CompanySite?, Never>?
+    /// Created and loaded while the splash is showing.
+    @State private var companyPage: CompanyPageViewModel?
+    @State private var companyPagePreparation: Task<CompanySite?, Never>?
 
     init(container: AppContainer) {
         self.container = container
@@ -31,9 +34,11 @@ struct RootView: View {
                     .zIndex(1)
             }
 
-            if case .company(let site) = viewModel.route {
-                CompanyPageView(viewModel: CompanyPageViewModel(site: site, onClose: { [viewModel] in viewModel.companyPageFinished() }))
-                    // Opaque at once, so nothing underneath shows while the splash fades.
+            // Already in place under the splash, so the page is laid out and drawn before it fades.
+            if let companyPage, viewModel.route == .splash || isCompanyRoute {
+                CompanyPageView(viewModel: companyPage)
+                    .allowsHitTesting(isCompanyRoute)
+                    .accessibilityHidden(!isCompanyRoute)
                     .transition(.asymmetric(insertion: .identity, removal: .opacity))
                     .zIndex(1)
             }
@@ -41,16 +46,16 @@ struct RootView: View {
             if viewModel.route == .splash {
                 SplashView(
                     viewModel: SplashViewModel(remoteConfig: container.remoteConfig, connection: container.connection),
-                    onReady: { viewModel.mountMain() },
+                    onReady: {
+                        viewModel.mountMain()
+                        startCompanyPage()
+                    },
                     onFinished: {
                         Task {
-                            let resolvedSite: CompanySite?
-                            if container.remoteConfig.config.companyPageEnabled {
-                                resolvedSite = await siteLookup?.value ?? CompanyPageViewModel.defaultSite()
-                            } else {
-                                resolvedSite = nil
-                            }
-                            viewModel.splashFinished(companySite: resolvedSite)
+                            // Settings may have arrived late, after the splash was ready.
+                            startCompanyPage()
+                            let site = await companyPagePreparation?.value
+                            viewModel.splashFinished(companySite: site)
                         }
                     }
                 )
@@ -85,5 +90,24 @@ struct RootView: View {
             }
         }
         #endif
+    }
+
+    private var isCompanyRoute: Bool {
+        if case .company = viewModel.route { return true }
+        return false
+    }
+
+    /// Loads the company page behind the splash, once, if it is switched on. The task ends
+    /// when the page is ready to be seen.
+    private func startCompanyPage() {
+        guard companyPagePreparation == nil, container.remoteConfig.config.companyPageEnabled else { return }
+        companyPagePreparation = Task {
+            let site = await siteLookup?.value ?? CompanyPageViewModel.defaultSite()
+            let page = CompanyPageViewModel(site: site, onClose: { [viewModel] in viewModel.companyPageFinished() })
+            companyPage = page
+            page.start()
+            await page.waitUntilReady()
+            return site
+        }
     }
 }

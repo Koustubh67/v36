@@ -23,10 +23,11 @@ struct SplashView: View {
             .opacity(appeared ? 1 : 0)
             GrainOverlay().ignoresSafeArea()
 
-            VStack(spacing: 24) {
+            // The logo starts exactly where the launch screen shows it (same size, centre of
+            // the full screen) and moves up, so the icon never disappears between the two.
+            ZStack {
                 FortegraLogo(size: 116, isAnimating: true)
-                    .scaleEffect(appeared ? 1 : 0.8)
-                    .opacity(appeared ? 1 : 0)
+                    .offset(y: appeared ? -46 : 0)
                 VStack(spacing: 6) {
                     Text("Fortegra")
                         .font(Theme.Typography.display(36))
@@ -37,8 +38,10 @@ struct SplashView: View {
                         .foregroundStyle(Theme.Palette.textSecondary)
                 }
                 .opacity(appeared ? 1 : 0)
-                .offset(y: appeared ? 0 : 10)
+                .offset(y: appeared ? 72 : 82)
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .ignoresSafeArea()
 
             VStack {
                 Spacer()

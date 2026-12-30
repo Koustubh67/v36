@@ -2,8 +2,8 @@ import Foundation
 import Observation
 import WebKit
 
-/// Drives the company page: tries each address in turn, keeps browsing on the approved
-/// domains, and lets the app carry on when no address opens.
+/// Drives the company page: loads it while the splash is showing, tries each address in
+/// turn and keeps browsing on the approved domains.
 @MainActor
 @Observable
 final class CompanyPageViewModel: NSObject {
@@ -18,6 +18,8 @@ final class CompanyPageViewModel: NSObject {
 
     private(set) var isLoading = true
     private(set) var hasShownPage = false
+    /// No address could be opened, so there is nothing to show yet.
+    private(set) var hasFailed = false
     private(set) var canGoBack = false
     private(set) var canGoForward = false
     // MARK: - Safari / Outside Link Handling (Commented Out)
@@ -30,6 +32,7 @@ final class CompanyPageViewModel: NSObject {
     // @ObservationIgnored private let onClose: () -> Void
     @ObservationIgnored private let patience: Duration
     @ObservationIgnored private var attempt = 0
+    @ObservationIgnored private var hasFinishedFirstLoad = false
     @ObservationIgnored private var deadline: Task<Void, Never>?
     // @ObservationIgnored private var isClosed = false
     @ObservationIgnored private var watchers: [NSKeyValueObservation] = []
@@ -64,6 +67,21 @@ final class CompanyPageViewModel: NSObject {
         openCurrentAddress()
     }
 
+    /// Returns once the page is drawn, or no address opened. The splash waits for this, so
+    /// the page never appears half loaded. A slow page is shown `grace` after it first appears.
+    func waitUntilReady(grace: Duration = .seconds(5)) async {
+        let clock = ContinuousClock()
+        var shownAt: ContinuousClock.Instant?
+        while !hasFinishedFirstLoad, !hasFailed, !Task.isCancelled {
+            if hasShownPage {
+                let since = shownAt ?? clock.now
+                shownAt = since
+                if clock.now - since >= grace { return }
+            }
+            try? await Task.sleep(for: .milliseconds(50))
+        }
+    }
+
     // MARK: - Continue Button Action (Commented Out)
     /// The Continue button, always available.
     /*
@@ -92,7 +110,7 @@ final class CompanyPageViewModel: NSObject {
         }
     }
 
-    /// Before anything has been shown: move to the backup, or on into the app.
+    /// Before anything has been shown: move to the backup, or report that nothing opened.
     func addressFailed() {
         // guard !hasShownPage, !isClosed else { return }
         guard !hasShownPage else { return }
@@ -103,11 +121,13 @@ final class CompanyPageViewModel: NSObject {
             // MARK: - Continue / Close Fallback (Commented Out)
             // close()
             isLoading = false
+            hasFailed = true
         }
     }
 
     private func pageAppeared() {
         hasShownPage = true
+        hasFailed = false
         deadline?.cancel()
     }
 
@@ -144,15 +164,27 @@ extension CompanyPageViewModel: WKNavigationDelegate, WKUIDelegate {
 
     func webView(_ webView: WKWebView, decidePolicyFor response: WKNavigationResponse) async -> WKNavigationResponsePolicy {
         if response.isForMainFrame, !hasShownPage,
-           let status = (response.response as? HTTPURLResponse)?.statusCode, status >= 400 {
+           let status = (response.response as? HTTPURLResponse)?.statusCode, Self.isServerFailure(status) {
             addressFailed()
             return .cancel
         }
         return response.canShowMIMEType ? .allow : .cancel
     }
 
+    /// 2xx pages, redirects and 4xx pages (404, 403…) are shown as the server sends them, so
+    /// Back, Home and Reload stay usable. Only a 5xx moves on to the backup address.
+    nonisolated static func isServerFailure(_ status: Int) -> Bool { status >= 500 }
+
     func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
         pageAppeared()
+    }
+
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        hasFinishedFirstLoad = true
+    }
+
+    func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
+        hasFinishedFirstLoad = true
     }
 
     func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {

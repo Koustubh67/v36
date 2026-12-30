@@ -19,8 +19,12 @@ struct CompanyPageView: View {
             ZStack {
                 WebCanvas(webView: viewModel.webView)
                     .opacity(viewModel.hasShownPage ? 1 : 0)
-                if !viewModel.hasShownPage {
-                    ProgressView().tint(Theme.Palette.cream)
+                if viewModel.hasFailed {
+                    Text("Couldn't open the page. Check your connection, then tap Reload.")
+                        .font(Theme.Typography.body(16))
+                        .foregroundStyle(Theme.Palette.textSecondary)
+                        .multilineTextAlignment(.center)
+                        .padding(32)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
