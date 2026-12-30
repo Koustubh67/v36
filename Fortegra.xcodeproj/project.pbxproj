@@ -1,0 +1,1031 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		018FF2A52F7AA1069C339585 /* LocalMusicLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60819C40431DC8CA6670F95F /* LocalMusicLibrary.swift */; };
+		0515B2FE16D3B4E4FB0AEBE6 /* DeckLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 623244DD89D2B5E7041FE2AA /* DeckLoader.swift */; };
+		085B499D677E6E0C5DF343A6 /* ConnectionMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99EA2C87A52ABD340938A644 /* ConnectionMonitor.swift */; };
+		09480D9F827F501DA57D319F /* AppearanceConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8570D98C6D6126CED67D823D /* AppearanceConfigurator.swift */; };
+		0E31CCF2F874B2FAD3E8E376 /* DeckModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B416534FDF874B1B6D34B0 /* DeckModels.swift */; };
+		13F38AD97DB1FB5B913EEE14 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A4A87A48C583070B62A091 /* OnboardingView.swift */; };
+		15C378EB95FD0BA8C76669AA /* DecksViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F5AAD4EECDD0FDB043D327 /* DecksViewModel.swift */; };
+		15D891600F489AAE2BA6DE66 /* PreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D676EA2F1A04501F28CCCCA /* PreferencesStore.swift */; };
+		174E0012C62B730D17993316 /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6505DE512B8C015D7A4EE33D /* AudioSessionManager.swift */; };
+		192EECC79C78C69F0A5D4832 /* RootViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7AD9457EF35ADB6D0D34E2 /* RootViewModel.swift */; };
+		19B87D03B3AE4EC3DA16F2E0 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2C4D45405FA70FAC394F77 /* AppContainer.swift */; };
+		1A9FEF37BD85DFDFD5F2CA30 /* FoldersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E866793D2A5E43F9BC0A4985 /* FoldersView.swift */; };
+		1B996A710262D8251465071B /* AudiusDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219D55A57688AC4A2417B38 /* AudiusDTO.swift */; };
+		1EE50A7A85E1B4847BEF7DD1 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0522671ABAE9251092390AA9 /* HTTPClient.swift */; };
+		1F974CA5137F42790A61C3D5 /* Explore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E46C6D16185AC10123824DD /* Explore.swift */; };
+		2494B2DF896400CA17DC5435 /* RemoteConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208726178EBBAE5876C0AAC8 /* RemoteConfigService.swift */; };
+		2AF03F150545BC174655A92E /* DatabaseObservation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3123ECA72638183CD647945 /* DatabaseObservation.swift */; };
+		2D9D630CE4BCF50461C20050 /* DebugAutomation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9B76019BE8E4AD37468550 /* DebugAutomation.swift */; };
+		3211E1A322AA6B9D2E95D428 /* FoldersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5602E5347A33C625CF9A1282 /* FoldersViewModel.swift */; };
+		3617DF8F30CCC11C6C8349A5 /* ScrollingWaveform.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA511803CDD6468ED965E078 /* ScrollingWaveform.swift */; };
+		3C8B9BB518C7BF3B2FB0EFE8 /* WaveformMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E7389A2F16635A641B4615A /* WaveformMath.swift */; };
+		3CA932D1393675C1C4442A67 /* FolderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1CF571FC403BEA2BA250B59 /* FolderStore.swift */; };
+		3EE0D4AD90D08B68A785F37D /* MixerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F588ACB5CB9C5E40892EFB9 /* MixerEngine.swift */; };
+		43BC3CFE338138B8B5CAF7B3 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F292DA0B406A56C00FE243E9 /* ControlPanelView.swift */; };
+		450F1D1A488101B8C0A93EAA /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0837DE295BFAF658820235A6 /* SplashView.swift */; };
+		4522E49E0794514E17B5CBE7 /* ModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760864DF663DD6BEFA6E22D9 /* ModelTests.swift */; };
+		4FAB829216C352A0CA929641 /* NavigationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0883CC341893076C4E9A8D1F /* NavigationState.swift */; };
+		5127BFA2B1F46734B40EA2E2 /* SoundBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C0DD8D48035DADA9582B6A /* SoundBank.swift */; };
+		5EA2A10C5AC6744387D54274 /* CompanyPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D19D99AA28AE1B2CB11AEBF8 /* CompanyPageView.swift */; };
+		63C210DD4140D418CEC72505 /* FortegraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F934D20E652C94E5A30E83F4 /* FortegraApp.swift */; };
+		640735B452759CF5B5325E9D /* FirebaseBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD7DEE710DC088EF5FE2CE17 /* FirebaseBootstrap.swift */; };
+		64BC34B36BD9683B149B5357 /* DeckSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B52B0F9DB3AC090604477D0 /* DeckSheets.swift */; };
+		67BB99C7197C587E9DCCB7C9 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4E2B6EA31392CA0F60CE765E /* PrivacyInfo.xcprivacy */; };
+		6E1ABDDE2B808C3E73CDA3A3 /* CompanySite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B91FA023C7DF93FE44686F /* CompanySite.swift */; };
+		71AAB2E6A595C83EF5106FC6 /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680A796532033A96A38C6996 /* ExploreViewModel.swift */; };
+		7782417BACE46D774C484F93 /* KnobView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D6A4B28F6EF2EBF4632D09C /* KnobView.swift */; };
+		78294234A4A8827D289F9858 /* RealtimeDatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DAE37521319FF84E1505729 /* RealtimeDatabaseService.swift */; };
+		78C0B4A1EB3AEF238DE6354F /* LevelMeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3633F06303202CA124E9F578 /* LevelMeter.swift */; };
+		79D62F10942AF027055805DE /* DeckController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8B8CE0E14F6EA27005230C0 /* DeckController.swift */; };
+		7B7941CABC3A424F82424BF7 /* DecksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F96A61628B1776459B39D194 /* DecksView.swift */; };
+		7B99A85E8E3306086A50C2AA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE09593115B687EBDF30496 /* RootView.swift */; };
+		7BF925FDE02B1620AAA22FE5 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39CF9AC8F0AB56B08AC8F78A /* Formatting.swift */; };
+		7FD253241B4B840C96526844 /* VinylPlatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9620714F7936020EF062BED /* VinylPlatter.swift */; };
+		82D0618D046572599F7CD397 /* OnboardingPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A58AF913E2161B02DDBA95E6 /* OnboardingPageView.swift */; };
+		8764A853A546E44C1EE092C1 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 34B32CE068EAFEB6C706DE33 /* FirebaseAppCheck */; };
+		8B611F10CA6E98976AFF2D01 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 47F4CD1D154A7668C2F4DDE7 /* GoogleService-Info.plist */; };
+		8C6DD7C4CC0F54ABABC5305C /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F857D638A8E5CAAF6A1432 /* AppConfig.swift */; };
+		8F75AB47889FDCE3F92576B1 /* TrackCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5F0819E57B4257D5323676 /* TrackCache.swift */; };
+		911AF3134E5D4BAFA3E476EE /* TrackRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643FB8AFF63A697413FBA1B2 /* TrackRepository.swift */; };
+		924C621E844212B396AE997E /* CommonComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0A21DE704673BF8EBB41B63 /* CommonComponents.swift */; };
+		959F7BFACD6669692AD6F9A2 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1AE6CE65B6E541E4DD62F98 /* MainViewModel.swift */; };
+		9864FA2D8FF53EC8CDA1F5AD /* AppLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 649145FD81678DBC451C3ACA /* AppLog.swift */; };
+		A32E2D871BC0C64B8FAAC10B /* CrossfaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223F8D8D91FEF3252D1B26BF /* CrossfaderView.swift */; };
+		A3823FCA1298F8BE4F35C90A /* WaveformAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6F4B3AC09EC205DE9DFE78B /* WaveformAnalyzer.swift */; };
+		A7B2F07EC63D655300B59E0D /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254CE2374FE2E272A0F6CCF3 /* Color+Hex.swift */; };
+		AD030512B25B282C0F1E8DDF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF2456BB923643D314B5553 /* SettingsView.swift */; };
+		B2F94A43D96BE1E589EB0AA4 /* SplashViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3528662FA42FF12131DB299 /* SplashViewModel.swift */; };
+		B3FE93B9B840AFB9A76F164D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1BB410B1C7B40344D35A83A0 /* Assets.xcassets */; };
+		B51FFF60BE2AB21797751F7E /* DeckColumnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8798E67FE736F0DFE51A2C0 /* DeckColumnView.swift */; };
+		B55646184F4DDF8B78DDFD95 /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE7F8552C973A08838CC1D2 /* ExploreView.swift */; };
+		BFE0D0BC128FF809C8F7BE30 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B00A27F02B69F1F1B53316D /* Track.swift */; };
+		BFF838BA936E58C97D45FFD4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F69E6D6F5AD07F0A6617CFF /* Theme.swift */; };
+		C69E4AFA28741E2EB3156132 /* FortegraLogo.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5909357CC73F2259F4547F /* FortegraLogo.swift */; };
+		C85448F1C4AC263D232B4033 /* AudiusAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A5A211B166094880D08D2C /* AudiusAPI.swift */; };
+		CC9507FEF7B87A3F2B0E9877 /* SoundPadPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39E0E52D19641BDA2F16D827 /* SoundPadPlayer.swift */; };
+		CEA8706ED74D0BFF2C043AB7 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A031BC9493CBEAB03301BB5 /* SettingsViewModel.swift */; };
+		D1C8AD332F3ABD818B38C9E5 /* OnboardingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F58473B4998DCDFB6B69E2 /* OnboardingPage.swift */; };
+		D60FA1606760948B7A07AC92 /* Folder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CBF98395F2C8306070E1AE /* Folder.swift */; };
+		E05F5DCA27A62B1877A61151 /* AppDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F27E794BB275EDE119EF19F /* AppDataService.swift */; };
+		E1BC3BE41072EE07C6793718 /* EmptyIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3332E97DE9CC04AA4005624F /* EmptyIllustration.swift */; };
+		EA2ED8FC82D620EF3B65F913 /* LoopSequencer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F8D350137D89A28DF4FED8 /* LoopSequencer.swift */; };
+		F55F6E53907A9690D3DD25A4 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 2EAB1666D3242E529EFFF4AD /* FirebaseRemoteConfig */; };
+		F5D0DBBF491CB5C9C5130C20 /* SoundBankTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D5608E983351C510C92971 /* SoundBankTests.swift */; };
+		F5F6866DB3C7F258D9539E20 /* CompanyPageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B138714A123F9CA47F4441A /* CompanyPageViewModel.swift */; };
+		F8132AB52DE99BBF840D5F07 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C889C7F4A045D711FA40FADE /* OnboardingViewModel.swift */; };
+		F84805524F9DFB39CAF2A134 /* CompanyPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05784AF86C10131A63CDF35B /* CompanyPageTests.swift */; };
+		FAC0040A8B532366616B4F34 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 560A3C2F6B4B1CB4AB1FAFB6 /* FirebaseDatabase */; };
+		FBD363560D07BF2B677A4725 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD4329259F785DCACFCFB3D1 /* MainTabView.swift */; };
+		FBE2A874A85E662E2134B4ED /* PreviewPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B16FFF865BFCFCEB474FDED6 /* PreviewPlayer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E9210C676FA5B4540CE1B6C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2D928B83BE56D27D183F58F8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 341C46C19ACF9CBF1B8AE173;
+			remoteInfo = Fortegra;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0522671ABAE9251092390AA9 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPClient.swift; sourceTree = "<group>"; };
+		05784AF86C10131A63CDF35B /* CompanyPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyPageTests.swift; sourceTree = "<group>"; };
+		0837DE295BFAF658820235A6 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		0883CC341893076C4E9A8D1F /* NavigationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationState.swift; sourceTree = "<group>"; };
+		1BB410B1C7B40344D35A83A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		208726178EBBAE5876C0AAC8 /* RemoteConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteConfigService.swift; sourceTree = "<group>"; };
+		21B91FA023C7DF93FE44686F /* CompanySite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanySite.swift; sourceTree = "<group>"; };
+		223F8D8D91FEF3252D1B26BF /* CrossfaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossfaderView.swift; sourceTree = "<group>"; };
+		254CE2374FE2E272A0F6CCF3 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		2DF2456BB923643D314B5553 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2F69E6D6F5AD07F0A6617CFF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3332E97DE9CC04AA4005624F /* EmptyIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyIllustration.swift; sourceTree = "<group>"; };
+		3633F06303202CA124E9F578 /* LevelMeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelMeter.swift; sourceTree = "<group>"; };
+		39CF9AC8F0AB56B08AC8F78A /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		39E0E52D19641BDA2F16D827 /* SoundPadPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPadPlayer.swift; sourceTree = "<group>"; };
+		3E7389A2F16635A641B4615A /* WaveformMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformMath.swift; sourceTree = "<group>"; };
+		3F588ACB5CB9C5E40892EFB9 /* MixerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixerEngine.swift; sourceTree = "<group>"; };
+		42B416534FDF874B1B6D34B0 /* DeckModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckModels.swift; sourceTree = "<group>"; };
+		47F4CD1D154A7668C2F4DDE7 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		4AE09593115B687EBDF30496 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4E2B6EA31392CA0F60CE765E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		5602E5347A33C625CF9A1282 /* FoldersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldersViewModel.swift; sourceTree = "<group>"; };
+		5B138714A123F9CA47F4441A /* CompanyPageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyPageViewModel.swift; sourceTree = "<group>"; };
+		5D7AD9457EF35ADB6D0D34E2 /* RootViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewModel.swift; sourceTree = "<group>"; };
+		60819C40431DC8CA6670F95F /* LocalMusicLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalMusicLibrary.swift; sourceTree = "<group>"; };
+		623244DD89D2B5E7041FE2AA /* DeckLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckLoader.swift; sourceTree = "<group>"; };
+		643FB8AFF63A697413FBA1B2 /* TrackRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackRepository.swift; sourceTree = "<group>"; };
+		649145FD81678DBC451C3ACA /* AppLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLog.swift; sourceTree = "<group>"; };
+		6505DE512B8C015D7A4EE33D /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		65A5A211B166094880D08D2C /* AudiusAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudiusAPI.swift; sourceTree = "<group>"; };
+		680A796532033A96A38C6996 /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreViewModel.swift; sourceTree = "<group>"; };
+		6E46C6D16185AC10123824DD /* Explore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Explore.swift; sourceTree = "<group>"; };
+		760864DF663DD6BEFA6E22D9 /* ModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTests.swift; sourceTree = "<group>"; };
+		7B9B76019BE8E4AD37468550 /* DebugAutomation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugAutomation.swift; sourceTree = "<group>"; };
+		7D6A4B28F6EF2EBF4632D09C /* KnobView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnobView.swift; sourceTree = "<group>"; };
+		7DAE37521319FF84E1505729 /* RealtimeDatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeDatabaseService.swift; sourceTree = "<group>"; };
+		7F27E794BB275EDE119EF19F /* AppDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDataService.swift; sourceTree = "<group>"; };
+		7F5F0819E57B4257D5323676 /* TrackCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackCache.swift; sourceTree = "<group>"; };
+		80F8D350137D89A28DF4FED8 /* LoopSequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopSequencer.swift; sourceTree = "<group>"; };
+		82C0DD8D48035DADA9582B6A /* SoundBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundBank.swift; sourceTree = "<group>"; };
+		84F58473B4998DCDFB6B69E2 /* OnboardingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage.swift; sourceTree = "<group>"; };
+		8570D98C6D6126CED67D823D /* AppearanceConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearanceConfigurator.swift; sourceTree = "<group>"; };
+		87D5608E983351C510C92971 /* SoundBankTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundBankTests.swift; sourceTree = "<group>"; };
+		8B00A27F02B69F1F1B53316D /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		8BE7F8552C973A08838CC1D2 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		8D676EA2F1A04501F28CCCCA /* PreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesStore.swift; sourceTree = "<group>"; };
+		934F711EF4F68F51A8C7C723 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		97F857D638A8E5CAAF6A1432 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		99EA2C87A52ABD340938A644 /* ConnectionMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionMonitor.swift; sourceTree = "<group>"; };
+		9A031BC9493CBEAB03301BB5 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		9A2C4D45405FA70FAC394F77 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		9B52B0F9DB3AC090604477D0 /* DeckSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckSheets.swift; sourceTree = "<group>"; };
+		A1AE6CE65B6E541E4DD62F98 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		A58AF913E2161B02DDBA95E6 /* OnboardingPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageView.swift; sourceTree = "<group>"; };
+		A8798E67FE736F0DFE51A2C0 /* DeckColumnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckColumnView.swift; sourceTree = "<group>"; };
+		AD4329259F785DCACFCFB3D1 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B16FFF865BFCFCEB474FDED6 /* PreviewPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewPlayer.swift; sourceTree = "<group>"; };
+		B6F4B3AC09EC205DE9DFE78B /* WaveformAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformAnalyzer.swift; sourceTree = "<group>"; };
+		B8B8CE0E14F6EA27005230C0 /* DeckController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckController.swift; sourceTree = "<group>"; };
+		BAAD33602DD98905D5A269FB /* FortegraTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FortegraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0A21DE704673BF8EBB41B63 /* CommonComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonComponents.swift; sourceTree = "<group>"; };
+		C889C7F4A045D711FA40FADE /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		CCAA1648EAED5C45A59D0FFE /* Fortegra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fortegra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D19D99AA28AE1B2CB11AEBF8 /* CompanyPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyPageView.swift; sourceTree = "<group>"; };
+		D1CBF98395F2C8306070E1AE /* Folder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Folder.swift; sourceTree = "<group>"; };
+		D219D55A57688AC4A2417B38 /* AudiusDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudiusDTO.swift; sourceTree = "<group>"; };
+		D5F5AAD4EECDD0FDB043D327 /* DecksViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecksViewModel.swift; sourceTree = "<group>"; };
+		D9620714F7936020EF062BED /* VinylPlatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VinylPlatter.swift; sourceTree = "<group>"; };
+		DD7DEE710DC088EF5FE2CE17 /* FirebaseBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseBootstrap.swift; sourceTree = "<group>"; };
+		E5A4A87A48C583070B62A091 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E866793D2A5E43F9BC0A4985 /* FoldersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldersView.swift; sourceTree = "<group>"; };
+		ED5909357CC73F2259F4547F /* FortegraLogo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FortegraLogo.swift; sourceTree = "<group>"; };
+		F1CF571FC403BEA2BA250B59 /* FolderStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderStore.swift; sourceTree = "<group>"; };
+		F292DA0B406A56C00FE243E9 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		F3123ECA72638183CD647945 /* DatabaseObservation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseObservation.swift; sourceTree = "<group>"; };
+		F3528662FA42FF12131DB299 /* SplashViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewModel.swift; sourceTree = "<group>"; };
+		F934D20E652C94E5A30E83F4 /* FortegraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FortegraApp.swift; sourceTree = "<group>"; };
+		F96A61628B1776459B39D194 /* DecksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecksView.swift; sourceTree = "<group>"; };
+		FA511803CDD6468ED965E078 /* ScrollingWaveform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollingWaveform.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AEC4B661F8CAACDA6D3157AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC0040A8B532366616B4F34 /* FirebaseDatabase in Frameworks */,
+				F55F6E53907A9690D3DD25A4 /* FirebaseRemoteConfig in Frameworks */,
+				8764A853A546E44C1EE092C1 /* FirebaseAppCheck in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05F439705A3492751409E15B /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				5D7AD9457EF35ADB6D0D34E2 /* RootViewModel.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		08735C0444388DC8BECFD045 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				254CE2374FE2E272A0F6CCF3 /* Color+Hex.swift */,
+				39CF9AC8F0AB56B08AC8F78A /* Formatting.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0DAF169AF58AF3261616B0A6 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				AD4329259F785DCACFCFB3D1 /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		0E9C5170E358138BFF9003EC /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				6505DE512B8C015D7A4EE33D /* AudioSessionManager.swift */,
+				B8B8CE0E14F6EA27005230C0 /* DeckController.swift */,
+				623244DD89D2B5E7041FE2AA /* DeckLoader.swift */,
+				80F8D350137D89A28DF4FED8 /* LoopSequencer.swift */,
+				3F588ACB5CB9C5E40892EFB9 /* MixerEngine.swift */,
+				B16FFF865BFCFCEB474FDED6 /* PreviewPlayer.swift */,
+				82C0DD8D48035DADA9582B6A /* SoundBank.swift */,
+				39E0E52D19641BDA2F16D827 /* SoundPadPlayer.swift */,
+				7F5F0819E57B4257D5323676 /* TrackCache.swift */,
+				643FB8AFF63A697413FBA1B2 /* TrackRepository.swift */,
+				B6F4B3AC09EC205DE9DFE78B /* WaveformAnalyzer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		12786EF1F454C9818B71B848 /* Company */ = {
+			isa = PBXGroup;
+			children = (
+				5B138714A123F9CA47F4441A /* CompanyPageViewModel.swift */,
+			);
+			path = Company;
+			sourceTree = "<group>";
+		};
+		1AB1D786AAB6556AF77E0DA1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BE6C1695EEA44C7B52E2586E /* Company */,
+				7827724508DE2B34E9333FB3 /* Decks */,
+				E4F8ADD578D5C085107CF1B1 /* Explore */,
+				D894844A1F64D720DC2F9B78 /* Folders */,
+				0DAF169AF58AF3261616B0A6 /* Main */,
+				A83F6D7179DDACF089FC8DD5 /* Onboarding */,
+				53CA3299E492560FDC97B85A /* Root */,
+				AB319531F63084C39CA6161F /* Settings */,
+				46D04E0661AAFB6DFDB165FA /* Splash */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		234B8294AFCFA721523A57F1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1BB410B1C7B40344D35A83A0 /* Assets.xcassets */,
+				47F4CD1D154A7668C2F4DDE7 /* GoogleService-Info.plist */,
+				934F711EF4F68F51A8C7C723 /* Info.plist */,
+				4E2B6EA31392CA0F60CE765E /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		243DC29A88F4640AE8BB61D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCAA1648EAED5C45A59D0FFE /* Fortegra.app */,
+				BAAD33602DD98905D5A269FB /* FortegraTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29E64107D9CAD259C93CF526 /* Decks */ = {
+			isa = PBXGroup;
+			children = (
+				D5F5AAD4EECDD0FDB043D327 /* DecksViewModel.swift */,
+			);
+			path = Decks;
+			sourceTree = "<group>";
+		};
+		2B58477F366768EAEFA37829 /* Folders */ = {
+			isa = PBXGroup;
+			children = (
+				5602E5347A33C625CF9A1282 /* FoldersViewModel.swift */,
+			);
+			path = Folders;
+			sourceTree = "<group>";
+		};
+		404A1AAC1087588D71686379 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				12786EF1F454C9818B71B848 /* Company */,
+				29E64107D9CAD259C93CF526 /* Decks */,
+				8D576738FB90BCD497496D52 /* Explore */,
+				2B58477F366768EAEFA37829 /* Folders */,
+				A7EC7D2AA2E58D2FB852F0E2 /* Main */,
+				59F3325C88C02EDBAC6B9AEC /* Onboarding */,
+				05F439705A3492751409E15B /* Root */,
+				893F11E8EA48D256D42E62EE /* Settings */,
+				41F068A60244C3B3A2DC7FDD /* Splash */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		40F2E2FE86F559D56919E707 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C0A21DE704673BF8EBB41B63 /* CommonComponents.swift */,
+				223F8D8D91FEF3252D1B26BF /* CrossfaderView.swift */,
+				3332E97DE9CC04AA4005624F /* EmptyIllustration.swift */,
+				7D6A4B28F6EF2EBF4632D09C /* KnobView.swift */,
+				3633F06303202CA124E9F578 /* LevelMeter.swift */,
+				ED5909357CC73F2259F4547F /* FortegraLogo.swift */,
+				FA511803CDD6468ED965E078 /* ScrollingWaveform.swift */,
+				D9620714F7936020EF062BED /* VinylPlatter.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		41F068A60244C3B3A2DC7FDD /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				F3528662FA42FF12131DB299 /* SplashViewModel.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		41F8D62BF6E55D5F968C2A56 /* FortegraTests */ = {
+			isa = PBXGroup;
+			children = (
+				05784AF86C10131A63CDF35B /* CompanyPageTests.swift */,
+				760864DF663DD6BEFA6E22D9 /* ModelTests.swift */,
+				87D5608E983351C510C92971 /* SoundBankTests.swift */,
+			);
+			path = FortegraTests;
+			sourceTree = "<group>";
+		};
+		44D333513B8241FD763B248E /* Fortegra */ = {
+			isa = PBXGroup;
+			children = (
+				FD350E04B99956F187782DDB /* App */,
+				B909026B9C633C3D961BE98F /* Core */,
+				8E97EB8F694058504B5DA367 /* Models */,
+				234B8294AFCFA721523A57F1 /* Resources */,
+				8C96B6325C5CF62D2D6F6D07 /* Services */,
+				404A1AAC1087588D71686379 /* ViewModels */,
+				1AB1D786AAB6556AF77E0DA1 /* Views */,
+			);
+			path = Fortegra;
+			sourceTree = "<group>";
+		};
+		46D04E0661AAFB6DFDB165FA /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				0837DE295BFAF658820235A6 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		53CA3299E492560FDC97B85A /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				4AE09593115B687EBDF30496 /* RootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		59F3325C88C02EDBAC6B9AEC /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				C889C7F4A045D711FA40FADE /* OnboardingViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		5A29B5BB51E33A2BD19B02D0 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				65A5A211B166094880D08D2C /* AudiusAPI.swift */,
+				0522671ABAE9251092390AA9 /* HTTPClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		60EFAE40C44A93B11855AD21 = {
+			isa = PBXGroup;
+			children = (
+				44D333513B8241FD763B248E /* Fortegra */,
+				41F8D62BF6E55D5F968C2A56 /* FortegraTests */,
+				243DC29A88F4640AE8BB61D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7827724508DE2B34E9333FB3 /* Decks */ = {
+			isa = PBXGroup;
+			children = (
+				F292DA0B406A56C00FE243E9 /* ControlPanelView.swift */,
+				A8798E67FE736F0DFE51A2C0 /* DeckColumnView.swift */,
+				9B52B0F9DB3AC090604477D0 /* DeckSheets.swift */,
+				F96A61628B1776459B39D194 /* DecksView.swift */,
+			);
+			path = Decks;
+			sourceTree = "<group>";
+		};
+		893F11E8EA48D256D42E62EE /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9A031BC9493CBEAB03301BB5 /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		8C96B6325C5CF62D2D6F6D07 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0E9C5170E358138BFF9003EC /* Audio */,
+				AFAE9C433E39FA542154751E /* Firebase */,
+				5A29B5BB51E33A2BD19B02D0 /* Networking */,
+				D8834912A5DBD23478C7D476 /* Storage */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8D576738FB90BCD497496D52 /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				680A796532033A96A38C6996 /* ExploreViewModel.swift */,
+			);
+			path = Explore;
+			sourceTree = "<group>";
+		};
+		8E97EB8F694058504B5DA367 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				97F857D638A8E5CAAF6A1432 /* AppConfig.swift */,
+				D219D55A57688AC4A2417B38 /* AudiusDTO.swift */,
+				21B91FA023C7DF93FE44686F /* CompanySite.swift */,
+				42B416534FDF874B1B6D34B0 /* DeckModels.swift */,
+				6E46C6D16185AC10123824DD /* Explore.swift */,
+				D1CBF98395F2C8306070E1AE /* Folder.swift */,
+				84F58473B4998DCDFB6B69E2 /* OnboardingPage.swift */,
+				8B00A27F02B69F1F1B53316D /* Track.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		98BB7A0198C5349FC9C0B6C9 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				649145FD81678DBC451C3ACA /* AppLog.swift */,
+				3E7389A2F16635A641B4615A /* WaveformMath.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A7DF8C7C313EA0C7787D8235 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				40F2E2FE86F559D56919E707 /* Components */,
+				8570D98C6D6126CED67D823D /* AppearanceConfigurator.swift */,
+				2F69E6D6F5AD07F0A6617CFF /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		A7EC7D2AA2E58D2FB852F0E2 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A1AE6CE65B6E541E4DD62F98 /* MainViewModel.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		A83F6D7179DDACF089FC8DD5 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				A58AF913E2161B02DDBA95E6 /* OnboardingPageView.swift */,
+				E5A4A87A48C583070B62A091 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AB319531F63084C39CA6161F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2DF2456BB923643D314B5553 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AFAE9C433E39FA542154751E /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+				99EA2C87A52ABD340938A644 /* ConnectionMonitor.swift */,
+				F3123ECA72638183CD647945 /* DatabaseObservation.swift */,
+				DD7DEE710DC088EF5FE2CE17 /* FirebaseBootstrap.swift */,
+				F1CF571FC403BEA2BA250B59 /* FolderStore.swift */,
+				7DAE37521319FF84E1505729 /* RealtimeDatabaseService.swift */,
+				208726178EBBAE5876C0AAC8 /* RemoteConfigService.swift */,
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		B909026B9C633C3D961BE98F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A7DF8C7C313EA0C7787D8235 /* DesignSystem */,
+				08735C0444388DC8BECFD045 /* Extensions */,
+				98BB7A0198C5349FC9C0B6C9 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		BE6C1695EEA44C7B52E2586E /* Company */ = {
+			isa = PBXGroup;
+			children = (
+				D19D99AA28AE1B2CB11AEBF8 /* CompanyPageView.swift */,
+			);
+			path = Company;
+			sourceTree = "<group>";
+		};
+		D8834912A5DBD23478C7D476 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				7F27E794BB275EDE119EF19F /* AppDataService.swift */,
+				60819C40431DC8CA6670F95F /* LocalMusicLibrary.swift */,
+				8D676EA2F1A04501F28CCCCA /* PreferencesStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		D894844A1F64D720DC2F9B78 /* Folders */ = {
+			isa = PBXGroup;
+			children = (
+				E866793D2A5E43F9BC0A4985 /* FoldersView.swift */,
+			);
+			path = Folders;
+			sourceTree = "<group>";
+		};
+		E4F8ADD578D5C085107CF1B1 /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				8BE7F8552C973A08838CC1D2 /* ExploreView.swift */,
+			);
+			path = Explore;
+			sourceTree = "<group>";
+		};
+		FD350E04B99956F187782DDB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9A2C4D45405FA70FAC394F77 /* AppContainer.swift */,
+				7B9B76019BE8E4AD37468550 /* DebugAutomation.swift */,
+				0883CC341893076C4E9A8D1F /* NavigationState.swift */,
+				F934D20E652C94E5A30E83F4 /* FortegraApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		341C46C19ACF9CBF1B8AE173 /* Fortegra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5FD16999D215FB76DC2F210 /* Build configuration list for PBXNativeTarget "Fortegra" */;
+			buildPhases = (
+				FEB0F0373D4A8731DB4B25A7 /* Sources */,
+				CB074AA509A5BB28F89C14C4 /* Resources */,
+				AEC4B661F8CAACDA6D3157AB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fortegra;
+			packageProductDependencies = (
+				560A3C2F6B4B1CB4AB1FAFB6 /* FirebaseDatabase */,
+				2EAB1666D3242E529EFFF4AD /* FirebaseRemoteConfig */,
+				34B32CE068EAFEB6C706DE33 /* FirebaseAppCheck */,
+			);
+			productName = Fortegra;
+			productReference = CCAA1648EAED5C45A59D0FFE /* Fortegra.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A97A4953B2D50AE2E37432F2 /* FortegraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE43168526738605D7160F53 /* Build configuration list for PBXNativeTarget "FortegraTests" */;
+			buildPhases = (
+				288219208C82D30DB3185DA8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5421B8FD4C08ED9DB9539FD /* PBXTargetDependency */,
+			);
+			name = FortegraTests;
+			packageProductDependencies = (
+			);
+			productName = FortegraTests;
+			productReference = BAAD33602DD98905D5A269FB /* FortegraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2D928B83BE56D27D183F58F8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					341C46C19ACF9CBF1B8AE173 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 79DA5ABB625F6B355FDF9071 /* Build configuration list for PBXProject "Fortegra" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 60EFAE40C44A93B11855AD21;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0204423019AC59CC972D8AB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 243DC29A88F4640AE8BB61D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				341C46C19ACF9CBF1B8AE173 /* Fortegra */,
+				A97A4953B2D50AE2E37432F2 /* FortegraTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB074AA509A5BB28F89C14C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3FE93B9B840AFB9A76F164D /* Assets.xcassets in Resources */,
+				8B611F10CA6E98976AFF2D01 /* GoogleService-Info.plist in Resources */,
+				67BB99C7197C587E9DCCB7C9 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		288219208C82D30DB3185DA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F84805524F9DFB39CAF2A134 /* CompanyPageTests.swift in Sources */,
+				4522E49E0794514E17B5CBE7 /* ModelTests.swift in Sources */,
+				F5D0DBBF491CB5C9C5130C20 /* SoundBankTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEB0F0373D4A8731DB4B25A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C6DD7C4CC0F54ABABC5305C /* AppConfig.swift in Sources */,
+				19B87D03B3AE4EC3DA16F2E0 /* AppContainer.swift in Sources */,
+				E05F5DCA27A62B1877A61151 /* AppDataService.swift in Sources */,
+				9864FA2D8FF53EC8CDA1F5AD /* AppLog.swift in Sources */,
+				09480D9F827F501DA57D319F /* AppearanceConfigurator.swift in Sources */,
+				174E0012C62B730D17993316 /* AudioSessionManager.swift in Sources */,
+				C85448F1C4AC263D232B4033 /* AudiusAPI.swift in Sources */,
+				1B996A710262D8251465071B /* AudiusDTO.swift in Sources */,
+				A7B2F07EC63D655300B59E0D /* Color+Hex.swift in Sources */,
+				924C621E844212B396AE997E /* CommonComponents.swift in Sources */,
+				5EA2A10C5AC6744387D54274 /* CompanyPageView.swift in Sources */,
+				F5F6866DB3C7F258D9539E20 /* CompanyPageViewModel.swift in Sources */,
+				6E1ABDDE2B808C3E73CDA3A3 /* CompanySite.swift in Sources */,
+				085B499D677E6E0C5DF343A6 /* ConnectionMonitor.swift in Sources */,
+				43BC3CFE338138B8B5CAF7B3 /* ControlPanelView.swift in Sources */,
+				A32E2D871BC0C64B8FAAC10B /* CrossfaderView.swift in Sources */,
+				2AF03F150545BC174655A92E /* DatabaseObservation.swift in Sources */,
+				2D9D630CE4BCF50461C20050 /* DebugAutomation.swift in Sources */,
+				B51FFF60BE2AB21797751F7E /* DeckColumnView.swift in Sources */,
+				79D62F10942AF027055805DE /* DeckController.swift in Sources */,
+				0515B2FE16D3B4E4FB0AEBE6 /* DeckLoader.swift in Sources */,
+				0E31CCF2F874B2FAD3E8E376 /* DeckModels.swift in Sources */,
+				64BC34B36BD9683B149B5357 /* DeckSheets.swift in Sources */,
+				7B7941CABC3A424F82424BF7 /* DecksView.swift in Sources */,
+				15C378EB95FD0BA8C76669AA /* DecksViewModel.swift in Sources */,
+				E1BC3BE41072EE07C6793718 /* EmptyIllustration.swift in Sources */,
+				1F974CA5137F42790A61C3D5 /* Explore.swift in Sources */,
+				B55646184F4DDF8B78DDFD95 /* ExploreView.swift in Sources */,
+				71AAB2E6A595C83EF5106FC6 /* ExploreViewModel.swift in Sources */,
+				640735B452759CF5B5325E9D /* FirebaseBootstrap.swift in Sources */,
+				D60FA1606760948B7A07AC92 /* Folder.swift in Sources */,
+				3CA932D1393675C1C4442A67 /* FolderStore.swift in Sources */,
+				1A9FEF37BD85DFDFD5F2CA30 /* FoldersView.swift in Sources */,
+				3211E1A322AA6B9D2E95D428 /* FoldersViewModel.swift in Sources */,
+				7BF925FDE02B1620AAA22FE5 /* Formatting.swift in Sources */,
+				1EE50A7A85E1B4847BEF7DD1 /* HTTPClient.swift in Sources */,
+				7782417BACE46D774C484F93 /* KnobView.swift in Sources */,
+				78C0B4A1EB3AEF238DE6354F /* LevelMeter.swift in Sources */,
+				018FF2A52F7AA1069C339585 /* LocalMusicLibrary.swift in Sources */,
+				EA2ED8FC82D620EF3B65F913 /* LoopSequencer.swift in Sources */,
+				FBD363560D07BF2B677A4725 /* MainTabView.swift in Sources */,
+				959F7BFACD6669692AD6F9A2 /* MainViewModel.swift in Sources */,
+				3EE0D4AD90D08B68A785F37D /* MixerEngine.swift in Sources */,
+				4FAB829216C352A0CA929641 /* NavigationState.swift in Sources */,
+				D1C8AD332F3ABD818B38C9E5 /* OnboardingPage.swift in Sources */,
+				82D0618D046572599F7CD397 /* OnboardingPageView.swift in Sources */,
+				13F38AD97DB1FB5B913EEE14 /* OnboardingView.swift in Sources */,
+				F8132AB52DE99BBF840D5F07 /* OnboardingViewModel.swift in Sources */,
+				15D891600F489AAE2BA6DE66 /* PreferencesStore.swift in Sources */,
+				FBE2A874A85E662E2134B4ED /* PreviewPlayer.swift in Sources */,
+				63C210DD4140D418CEC72505 /* FortegraApp.swift in Sources */,
+				C69E4AFA28741E2EB3156132 /* FortegraLogo.swift in Sources */,
+				78294234A4A8827D289F9858 /* RealtimeDatabaseService.swift in Sources */,
+				2494B2DF896400CA17DC5435 /* RemoteConfigService.swift in Sources */,
+				7B99A85E8E3306086A50C2AA /* RootView.swift in Sources */,
+				192EECC79C78C69F0A5D4832 /* RootViewModel.swift in Sources */,
+				3617DF8F30CCC11C6C8349A5 /* ScrollingWaveform.swift in Sources */,
+				AD030512B25B282C0F1E8DDF /* SettingsView.swift in Sources */,
+				CEA8706ED74D0BFF2C043AB7 /* SettingsViewModel.swift in Sources */,
+				5127BFA2B1F46734B40EA2E2 /* SoundBank.swift in Sources */,
+				CC9507FEF7B87A3F2B0E9877 /* SoundPadPlayer.swift in Sources */,
+				450F1D1A488101B8C0A93EAA /* SplashView.swift in Sources */,
+				B2F94A43D96BE1E589EB0AA4 /* SplashViewModel.swift in Sources */,
+				BFF838BA936E58C97D45FFD4 /* Theme.swift in Sources */,
+				BFE0D0BC128FF809C8F7BE30 /* Track.swift in Sources */,
+				8F75AB47889FDCE3F92576B1 /* TrackCache.swift in Sources */,
+				911AF3134E5D4BAFA3E476EE /* TrackRepository.swift in Sources */,
+				7FD253241B4B840C96526844 /* VinylPlatter.swift in Sources */,
+				A3823FCA1298F8BE4F35C90A /* WaveformAnalyzer.swift in Sources */,
+				3C8B9BB518C7BF3B2FB0EFE8 /* WaveformMath.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E5421B8FD4C08ED9DB9539FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 341C46C19ACF9CBF1B8AE173 /* Fortegra */;
+			targetProxy = E9210C676FA5B4540CE1B6C0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		066BF1DDEB35521C0E7397D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6725B84B2BAA8B41F42DB42A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dangduyduong.fortegra.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fortegra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fortegra";
+			};
+			name = Release;
+		};
+		A7DD26E6DECF529C481B86BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D91D4F30875C1AA714196E6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Fortegra/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dangduyduong.fortegra;
+				PRODUCT_NAME = Fortegra;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DBAC14C47946254FBC8C2A9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Fortegra/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dangduyduong.fortegra;
+				PRODUCT_NAME = Fortegra;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA5F223690CBA158FA51A9EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dangduyduong.fortegra.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fortegra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fortegra";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		79DA5ABB625F6B355FDF9071 /* Build configuration list for PBXProject "Fortegra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7DD26E6DECF529C481B86BA /* Debug */,
+				066BF1DDEB35521C0E7397D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5FD16999D215FB76DC2F210 /* Build configuration list for PBXNativeTarget "Fortegra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D91D4F30875C1AA714196E6C /* Debug */,
+				DBAC14C47946254FBC8C2A9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BE43168526738605D7160F53 /* Build configuration list for PBXNativeTarget "FortegraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA5F223690CBA158FA51A9EF /* Debug */,
+				6725B84B2BAA8B41F42DB42A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0204423019AC59CC972D8AB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2EAB1666D3242E529EFFF4AD /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0204423019AC59CC972D8AB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		34B32CE068EAFEB6C706DE33 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0204423019AC59CC972D8AB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		560A3C2F6B4B1CB4AB1FAFB6 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0204423019AC59CC972D8AB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2D928B83BE56D27D183F58F8 /* Project object */;
+}

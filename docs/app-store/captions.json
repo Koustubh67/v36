@@ -1,0 +1,324 @@
+{
+ "shots": [
+  "decks",
+  "explore",
+  "cues",
+  "fx",
+  "folders",
+  "guide"
+ ],
+ "locales": {
+  "ar-SA": [
+   "أغنيتان.\nمزيج واحد.",
+   "اختر أغنية.\nواستمع أولًا.",
+   "حدّد موضعًا.\nوعُد إليه فورًا.",
+   "أضف الصدى\nوالريفيرب والفلتر",
+   "مجلد\nلكل مزاج",
+   "جديد على الدي جي؟\nتعلّم في ست خطوات."
+  ],
+  "ca": [
+   "Dues cançons.\nUna mescla.",
+   "Troba una cançó.\nEscolta-la abans.",
+   "Marca un punt.\nTorna-hi a l'instant.",
+   "Afegeix eco,\nreverberació i filtre",
+   "Una carpeta\nper a cada moment",
+   "Comences de DJ?\nAprèn-ne en sis passos."
+  ],
+  "cs": [
+   "Dvě skladby.\nJeden mix.",
+   "Najdi skladbu.\nNejdřív si ji poslechni.",
+   "Označ místo.\nSkoč zpátky.",
+   "Přidej echo,\nreverb a filtr",
+   "Složka\npro každou náladu",
+   "Začínáš jako DJ?\nNauč se to v 6 krocích."
+  ],
+  "da": [
+   "To sange.\nÉt mix.",
+   "Find en sang.\nLyt først.",
+   "Markér et sted.\nHop tilbage.",
+   "Tilføj ekko,\nrumklang og filter",
+   "En mappe\ntil hver stemning",
+   "Ny som DJ?\nLær det i seks trin."
+  ],
+  "de-DE": [
+   "Zwei Songs.\nEin Mix.",
+   "Song finden.\nErst anhören.",
+   "Stelle markieren.\nSofort zurückspringen.",
+   "Echo, Hall\nund Filter dazu",
+   "Ein Ordner\nfür jede Stimmung",
+   "Neu am DJ-Pult?\nLerne es in 6 Schritten."
+  ],
+  "el": [
+   "Δύο τραγούδια.\nΈνα μιξ.",
+   "Βρες ένα τραγούδι.\nΆκουσέ το πρώτα.",
+   "Βάλε ένα σημάδι.\nΓύρνα αμέσως εκεί.",
+   "Πρόσθεσε ηχώ,\nαντήχηση και φίλτρο",
+   "Ένας φάκελος\nγια κάθε διάθεση",
+   "Νέος στο DJing;\nΜάθε σε έξι βήματα."
+  ],
+  "en-AU": [
+   "Two songs.\nOne mix.",
+   "Find a song.\nListen first.",
+   "Mark a spot.\nJump right back.",
+   "Add echo,\nreverb and filter",
+   "A folder\nfor every mood",
+   "New to DJing?\nLearn in six steps."
+  ],
+  "en-CA": [
+   "Two songs.\nOne mix.",
+   "Find a song.\nListen first.",
+   "Mark a spot.\nJump right back.",
+   "Add echo,\nreverb and filter",
+   "A folder\nfor every mood",
+   "New to DJing?\nLearn in six steps."
+  ],
+  "en-GB": [
+   "Two songs.\nOne mix.",
+   "Find a song.\nListen first.",
+   "Mark a spot.\nJump right back.",
+   "Add echo,\nreverb and filter",
+   "A folder\nfor every mood",
+   "New to DJing?\nLearn in six steps."
+  ],
+  "en-US": [
+   "Two songs.\nOne mix.",
+   "Find a song.\nListen first.",
+   "Mark a spot.\nJump right back.",
+   "Add echo,\nreverb and filter",
+   "A folder\nfor every mood",
+   "New to DJing?\nLearn in six steps."
+  ],
+  "es-ES": [
+   "Dos canciones.\nUna mezcla.",
+   "Busca una canción.\nEscúchala antes.",
+   "Marca un punto.\nVuelve al instante.",
+   "Añade eco,\nreverb y filtro",
+   "Una carpeta\npara cada momento",
+   "¿Empiezas como DJ?\nAprende en seis pasos."
+  ],
+  "es-MX": [
+   "Dos canciones.\nUna mezcla.",
+   "Busca una canción.\nEscúchala primero.",
+   "Marca un punto.\nRegresa al instante.",
+   "Agrega eco,\nreverb y filtro",
+   "Una carpeta\npara cada momento",
+   "¿Empiezas como DJ?\nAprende en seis pasos."
+  ],
+  "fi": [
+   "Kaksi kappaletta.\nYksi miksaus.",
+   "Etsi kappale.\nKuuntele ensin.",
+   "Merkitse kohta.\nHyppää takaisin.",
+   "Lisää kaiku,\njälkikaiunta ja suodin",
+   "Kansio\njoka tunnelmaan",
+   "Uusi DJ?\nOpi kuudessa vaiheessa."
+  ],
+  "fr-CA": [
+   "Deux chansons.\nUn seul mix.",
+   "Trouvez une chanson.\nÉcoutez-la d'abord.",
+   "Marquez un point.\nRevenez-y aussitôt.",
+   "Ajoutez écho,\nréverb et filtre",
+   "Un dossier\npour chaque ambiance",
+   "Nouveau comme DJ?\nApprenez en six étapes."
+  ],
+  "fr-FR": [
+   "Deux morceaux.\nUn seul mix.",
+   "Trouvez un morceau.\nÉcoutez-le d'abord.",
+   "Marquez un point.\nRevenez-y aussitôt.",
+   "Ajoutez écho,\nréverb et filtre",
+   "Un dossier\npour chaque ambiance",
+   "Vous débutez comme DJ ?\nApprenez en six étapes."
+  ],
+  "he": [
+   "שני שירים.\nמיקס אחד.",
+   "מוצאים שיר.\nמאזינים קודם.",
+   "מסמנים נקודה.\nוקופצים חזרה.",
+   "מוסיפים אקו,\nריוורב ופילטר",
+   "תיקייה\nלכל מצב רוח",
+   "חדשים בדיג'יי?\nלומדים בשישה צעדים."
+  ],
+  "hi": [
+   "Two songs.\nOne mix.",
+   "Find a song.\nListen first.",
+   "Mark a spot.\nJump right back.",
+   "Add echo,\nreverb and filter",
+   "A folder\nfor every mood",
+   "New to DJing?\nLearn in six steps."
+  ],
+  "hr": [
+   "Dvije pjesme.\nJedan miks.",
+   "Pronađi pjesmu.\nPrvo je poslušaj.",
+   "Označi mjesto.\nOdmah se vrati.",
+   "Dodaj jeku,\nreverb i filtar",
+   "Mapa\nza svako raspoloženje",
+   "Tek počinješ kao DJ?\nNauči u šest koraka."
+  ],
+  "hu": [
+   "Két dal.\nEgy mix.",
+   "Keress egy dalt.\nElőbb hallgasd meg.",
+   "Jelölj meg egy pontot.\nUgorj vissza.",
+   "Adj hozzá visszhangot,\nzengetést és szűrőt",
+   "Egy mappa\nminden hangulathoz",
+   "Kezdő DJ vagy?\nTanuld meg 6 lépésben."
+  ],
+  "id": [
+   "Dua lagu.\nSatu mix.",
+   "Temukan lagu.\nDengarkan dulu.",
+   "Tandai satu titik.\nLangsung kembali.",
+   "Tambahkan echo,\nreverb, dan filter",
+   "Satu folder\nuntuk tiap suasana",
+   "Baru mulai jadi DJ?\nBelajar dalam 6 langkah."
+  ],
+  "it": [
+   "Due brani.\nUn solo mix.",
+   "Trova un brano.\nPrima ascoltalo.",
+   "Segna un punto.\nTorna lì subito.",
+   "Aggiungi eco,\nriverbero e filtro",
+   "Una cartella\nper ogni umore",
+   "Nuovo come DJ?\nImpara in sei passi."
+  ],
+  "ja": [
+   "2つの曲を\n1つのミックスに",
+   "曲を見つけて\nまずは試聴",
+   "好きな位置に印\nすぐに戻れる",
+   "エコー、リバーブ\nフィルターを追加",
+   "気分ごとに\nフォルダで整理",
+   "DJは初めて？\n6ステップで学べる"
+  ],
+  "ko": [
+   "두 곡을\n하나의 믹스로",
+   "노래를 찾고\n먼저 들어보세요",
+   "원하는 지점을 표시하고\n바로 돌아가세요",
+   "에코, 리버브,\n필터를 더하세요",
+   "기분에 따라\n폴더로 정리",
+   "디제잉이 처음인가요?\n6단계로 배워요"
+  ],
+  "ms": [
+   "Dua lagu.\nSatu adunan.",
+   "Cari lagu.\nDengar dahulu.",
+   "Tanda satu titik.\nTerus kembali.",
+   "Tambah gema,\nreverb dan penapis",
+   "Satu folder\nuntuk setiap suasana",
+   "Baru jadi DJ?\nBelajar dalam 6 langkah."
+  ],
+  "nl-NL": [
+   "Twee nummers.\nEén mix.",
+   "Vind een nummer.\nLuister eerst.",
+   "Markeer een punt.\nSpring direct terug.",
+   "Voeg echo,\ngalm en filter toe",
+   "Een map\nvoor elke stemming",
+   "Nieuw als dj?\nLeer het in zes stappen."
+  ],
+  "no": [
+   "To sanger.\nÉn miks.",
+   "Finn en sang.\nLytt først.",
+   "Marker et punkt.\nHopp rett tilbake.",
+   "Legg til ekko,\nromklang og filter",
+   "En mappe\nfor hver stemning",
+   "Ny som DJ?\nLær det i seks steg."
+  ],
+  "pl": [
+   "Dwa utwory.\nJeden miks.",
+   "Znajdź utwór.\nNajpierw posłuchaj.",
+   "Zaznacz miejsce.\nWróć w mgnieniu oka.",
+   "Dodaj echo,\npogłos i filtr",
+   "Folder\nna każdy nastrój",
+   "Zaczynasz jako DJ?\nNaucz się w 6 krokach."
+  ],
+  "pt-BR": [
+   "Duas músicas.\nUm só mix.",
+   "Encontre uma música.\nOuça antes.",
+   "Marque um ponto.\nVolte na hora.",
+   "Adicione eco,\nreverb e filtro",
+   "Uma pasta\npara cada clima",
+   "Começando como DJ?\nAprenda em seis passos."
+  ],
+  "pt-PT": [
+   "Duas músicas.\nUma só mistura.",
+   "Encontre uma música.\nOuça primeiro.",
+   "Marque um ponto.\nVolte num instante.",
+   "Adicione eco,\nreverberação e filtro",
+   "Uma pasta\npara cada ambiente",
+   "A começar como DJ?\nAprenda em seis passos."
+  ],
+  "ro": [
+   "Două melodii.\nUn singur mix.",
+   "Găsește o melodie.\nAscult-o întâi.",
+   "Marchează un punct.\nRevino imediat.",
+   "Adaugă ecou,\nreverb și filtru",
+   "Un dosar\npentru fiecare stare",
+   "La început ca DJ?\nÎnvață în șase pași."
+  ],
+  "ru": [
+   "Две песни.\nОдин микс.",
+   "Найдите песню.\nСначала послушайте.",
+   "Отметьте место.\nВернитесь к нему.",
+   "Добавьте эхо,\nреверб и фильтр",
+   "Папка\nпод любое настроение",
+   "Впервые за пультом?\nНаучитесь за 6 шагов."
+  ],
+  "sk": [
+   "Dve skladby.\nJeden mix.",
+   "Nájdi skladbu.\nNajprv si ju vypočuj.",
+   "Označ miesto.\nSkoč späť.",
+   "Pridaj echo,\nreverb a filter",
+   "Priečinok\npre každú náladu",
+   "Začínaš ako DJ?\nNauč sa to v 6 krokoch."
+  ],
+  "sv": [
+   "Två låtar.\nEn mix.",
+   "Hitta en låt.\nLyssna först.",
+   "Markera ett ställe.\nHoppa tillbaka.",
+   "Lägg till eko,\nreverb och filter",
+   "En mapp\nför varje stämning",
+   "Ny som DJ?\nLär dig i sex steg."
+  ],
+  "th": [
+   "สองเพลง\nหนึ่งมิกซ์",
+   "ค้นหาเพลง\nแล้วลองฟังก่อน",
+   "ทำเครื่องหมายไว้\nแล้วกลับมาทันที",
+   "เพิ่มเอคโค\nรีเวิร์บ และฟิลเตอร์",
+   "หนึ่งโฟลเดอร์\nสำหรับทุกอารมณ์",
+   "เพิ่งเริ่มเป็นดีเจ?\nเรียนรู้ใน 6 ขั้นตอน"
+  ],
+  "tr": [
+   "İki şarkı.\nTek miks.",
+   "Bir şarkı bul.\nÖnce dinle.",
+   "Bir nokta işaretle.\nHemen geri dön.",
+   "Eko, reverb\nve filtre ekle",
+   "Her ruh haline\nbir klasör",
+   "DJ'liğe yeni mi başladın?\nAltı adımda öğren."
+  ],
+  "uk": [
+   "Дві пісні.\nОдин мікс.",
+   "Знайдіть пісню.\nСпершу послухайте.",
+   "Позначте місце.\nПоверніться до нього.",
+   "Додайте ехо,\nреверб і фільтр",
+   "Папка\nпід кожен настрій",
+   "Уперше за пультом?\nНавчіться за 6 кроків."
+  ],
+  "vi": [
+   "Hai bài hát.\nMột bản mix.",
+   "Tìm bài hát.\nNghe thử trước.",
+   "Đánh dấu một điểm.\nQuay lại ngay.",
+   "Thêm echo,\nreverb và bộ lọc",
+   "Mỗi tâm trạng\nmột thư mục",
+   "Mới tập làm DJ?\nHọc trong sáu bước."
+  ],
+  "zh-Hans": [
+   "两首歌\n一段混音",
+   "找到歌曲\n先听再混",
+   "标记位置\n随时跳回",
+   "添加回声、混响\n和滤波效果",
+   "每种心情\n一个文件夹",
+   "刚接触 DJ？\n六步轻松学会"
+  ],
+  "zh-Hant": [
+   "兩首歌\n一段混音",
+   "找到歌曲\n先聽再混",
+   "標記位置\n隨時跳回",
+   "加入回聲、殘響\n和濾波效果",
+   "每種心情\n一個資料夾",
+   "剛接觸 DJ？\n六步輕鬆學會"
+  ]
+ }
+}

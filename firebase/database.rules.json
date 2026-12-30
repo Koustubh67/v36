@@ -3,6 +3,10 @@
     ".read": false,
     ".write": false,
 
+    "company_page": {
+      ".read": true
+    },
+
     "library": {
       "$deviceId": {
         ".read": "$deviceId.length === 36 && $deviceId.matches(/^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$/)",
